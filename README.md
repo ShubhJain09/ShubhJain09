@@ -29,6 +29,10 @@
         <li><a href="https://github.com/ShubhJain09/sentinel"><b>SENTINEL</b></a> &nbsp; An AI-powered security workspace built around safer workflows, verification, and runtime protection.</li>
         <br>
         <li><a href="https://github.com/ShubhJain09/echo-knowledge-decay"><b>ECHO</b></a> &nbsp; An AI-powered knowledge decay and evidence verification platform built with AWS.</li>
+        <br>
+        <li><a href="https://github.com/ShubhJain09/FLUX"><b>FLUX</b></a> &nbsp; An urban traffic observability platform that uses mathematics to infer road flows, verify solutions, and expose uncertainty.</li>
+        <br>
+        <li><a href="https://github.com/ShubhJain09/codesentinel"><b>CodeSentinel</b></a> &nbsp; A pre-merge security review workspace with line-level scan evidence, proposed fixes, and developer decisions.</li>
       </ul>
     </td>
     <td width="20%">
