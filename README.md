@@ -39,18 +39,13 @@
 <div align="center">
   <a href="https://github.com/ShubhJain09"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/shubh-mohta-68b934412/"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/ShubhJain09/shubhjain09.io"><img src="https://img.shields.io/badge/PORTFOLIO-555555?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio repository" /></a>
+  <a href="https://github.com/ShubhJain09/shubhjain09.io"><img src="./assets/portfolio-badge.svg" alt="Portfolio repository" /></a>
 </div>
 There's always one more thing to fix, one more corner case, and one more reason to read the source.
 
 
 I like the part of programming where a bug finally makes sense. Sometimes the fix is three lines. Sometimes the real fix is realizing I misunderstood the whole thing.
 
-
-🔗 Contribution
-<div align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ShubhJain09&theme=tokyo-night" alt="Shubh's GitHub contribution activity graph" width="100%" />
-</div>
 <!--
 **ShubhJain09/ShubhJain09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
